@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Price & Discount Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Price & Discount Calculator</h1>
+
+        <p>Calculate discount, tax, final price and shipping</p>
+
+        <div class="calculator">
+
+            <h2>Product Details</h2>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="productName">Product Name</label>
+                    <input type="text" id="productName" placeholder="Enter product name">
+                </div>
+
+                <div class="form-group">
+                    <label for="basePrice">Base Price (Rs.)</label>
+                    <input type="number" id="basePrice" placeholder="Enter price">
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="discountPercent">Discount (%)</label>
+                    <input type="number" id="discountPercent" placeholder="Enter discount">
+                </div>
+
+                <div class="form-group">
+                    <label for="taxRate">Tax Rate (%)</label>
+                    <input type="number" id="taxRate" placeholder="Enter tax">
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="stockStatus">Stock Status</label>
+
+                    <select id="stockStatus">
+                        <option value="">Select stock status</option>
+                        <option value="in_stock">In Stock</option>
+                        <option value="limited">Limited Stock</option>
+                        <option value="out_of_stock">Out of Stock</option>
+                    </select>
+                </div>
+
+            </div>
+
+
+            <div class="buttons">
+
+                <button id="calculateBtn">
+                    Calculate Price
+                </button>
+
+                <button id="clearBtn" class="clear-btn">
+                    Clear
+                </button>
+
+            </div>
+
+
+            <!-- Result -->
+
+            <div id="resultSection" class="result hidden">
+
+                <h2>Price Summary</h2>
+
+                <p>
+                    <span>Product Name:</span>
+                    <span id="resProductName">-</span>
+                </p>
+
+                <p>
+                    <span>Base Price:</span>
+                    <span>Rs. <span id="resBasePrice">-</span></span>
+                </p>
+
+                <p>
+                    <span>Discount:</span>
+                    <span id="resDiscount">-</span>
+                </p>
+
+                <p>
+                    <span>Discounted Price:</span>
+                    <span>Rs. <span id="resDiscountedPrice">-</span></span>
+                </p>
+
+                <p>
+                    <span>Tax:</span>
+                    <span>Rs. <span id="resTax">-</span></span>
+                </p>
+
+                <p class="final-price">
+                    <span>Final Price:</span>
+                    <span>Rs. <span id="resFinalPrice">-</span></span>
+                </p>
+
+                <p>
+                    <span>Shipping:</span>
+                    <span id="resShipping">-</span>
+                </p>
+
+                <p>
+                    <span>Stock Status:</span>
+                    <span id="resStockStatus">-</span>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
